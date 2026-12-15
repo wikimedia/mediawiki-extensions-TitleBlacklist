@@ -15,7 +15,8 @@
 			"Xiplus",
 			"乌拉跨氪",
 			"列维劳德",
-			"Wilf233"
+			"Wilf233",
+			"Ouclie"
 		]
 	},
 	"action-tboverride": "忽略禁用标题与用户名名单",
@@ -27,7 +28,7 @@
 	"titleblacklist-desc": "允许管理员通过[[MediaWiki:Titleblacklist|禁用标题名单]]和[[MediaWiki:Titlewhitelist|允许标题名单]]禁止页面和用户账号的创建",
 	"titleblacklist": "# 本页面为“禁用标题名单”。任何匹配本名单正则表达式的标题和用户名会被阻止建立和编辑。\n# 请使用\"#\"来添加注释。\n# 本页默认忽略大小写",
 	"titlewhitelist": "# 本页面为“允许标题名单”。 请使用\"#\"来添加注释。\n# 本页默认忽略大小写",
-	"titleblacklist-forbidden-edit": "标题 \"$2\" 已被禁止创建。\n其与以下禁用标题名单项匹配：<code>$1</code>",
+	"titleblacklist-forbidden-edit": "标题“$2”已被禁止{{#ifexist:{{FULLPAGENAME}}|编辑|创建}}。\n其与以下禁用标题名单项匹配：<code>$1</code>",
 	"titleblacklist-forbidden-move": "标题 \"$3\" 已被禁止创建，\"$2\" 无法移动至 \"$3\"。\n其与以下禁用标题名单项匹配： <code>$1</code>",
 	"titleblacklist-forbidden-upload": "文件名称“$2”已被禁止创建。\n其与以下禁用标题名单项匹配：<code>$1</code>",
 	"titleblacklist-forbidden-new-account": "用户名“$2”已被禁止创建。\n其与以下禁用标题名单项匹配：<code>$1</code>",
