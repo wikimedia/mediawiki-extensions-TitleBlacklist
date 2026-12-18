@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dj"
+		]
+	},
+	"apihelp-titleblacklist-summary": "Lapcím, fájlnév vagy felhasználónév ellenőrzése a címtiltólista alapján.",
+	"apihelp-titleblacklist-param-title": "A címtiltólista alapján ellenőrizendő karakterlánc.",
+	"apihelp-titleblacklist-param-action": "Az ellenőrizendő művelet.",
+	"apihelp-titleblacklist-param-nooverride": "Ne kísérelje meg a címtiltólista felülbírálását.",
+	"apihelp-titleblacklist-example-1": "Annak ellenőrzése, hogy a [[Foo]] szerepel-e a címtiltólistán",
+	"apihelp-titleblacklist-example-2": "Annak ellenőrzése, hogy a [[Bar]] szerkesztését tiltja-e a címtiltólista",
+	"apihelp-createaccount-param-ignoretitleblacklist": "A megtévesztő felhasználónevekre vonatkozó ellenőrzések kihagyása (a következő jogosultságok egyikét igényli: <code>tboverride</code>, <code>tboverride-account</code>)."
+}
