@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-titleblacklist-summary": "صفحہ عنوان، فائل ناں، یا صارف ناں کُوں TitleBlacklist دے مقابلے وچ جانچو۔",
+	"apihelp-titleblacklist-param-title": "او سٹرنگ جیندی بلیک لسٹ دے مقابلے وچ جانچ کرݨی ہے۔",
+	"apihelp-titleblacklist-param-action": "او عمل جیندا چیک کرݨا ہے۔",
+	"apihelp-titleblacklist-param-nooverride": "ٹائٹل بلیک لسٹ کُوں اوور رائیڈ کرݨ دی کوشش نہ کرو۔",
+	"apihelp-titleblacklist-example-1": "جانچو جو [[Foo]] بلیک لسٹ وچ ہے",
+	"apihelp-titleblacklist-example-2": "جانچو جو [[Bar]] ترمیم کیتے بلیک لسٹ وچ ہے",
+	"apihelp-createaccount-param-ignoretitleblacklist": "دھوکے دی جانچ نظر انداز کرو (اڳلے حقاں وچوں ہک ضروری ہے: <code>tboverride</code>، <code>tboverride-account</code>)۔"
+}
